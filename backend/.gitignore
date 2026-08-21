@@ -1,0 +1,14 @@
+.env
+.fabric_token
+.fabric_auth_record
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+dist/
+build/
+*.egg-info/
+.DS_Store
